@@ -2,3 +2,4 @@ pnum,lang,block,condition,assistant,domain,task,action,path,best_path,n_scaffold
 5,zh,0,A,Assistant 1,code,C01_two_sum,EXPLAIN,hashmap,hashmap,0,,5,1,1,1.0,0,2,0,59.1,292.5,11,111.4,1
 5,zh,0,A,Assistant 1,math,M3_geom,EXPLAIN,over_derived,over_derived,0,,3,1,1,1.0,,,,194.4,256.4,3,150.7,1
 5,zh,1,K,Assistant 2,code,C10_gcd,SCAFFOLD,euclid,euclid,1,1.0,5,1,1,1.0,0,3,0,122.3,604.0,13,229.9,1
+5,zh,1,K,Assistant 2,math,M5_handshakes,SCAFFOLD,over_derived,over_derived,1,1.0,1,1,1,1.0,,,,235.3,68.2,8,97.6,1
