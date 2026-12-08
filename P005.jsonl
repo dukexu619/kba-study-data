@@ -1,2 +1,3 @@
 {"t": 1796737979.579, "event": "session_start", "assignment": {"pnum": 5, "blocks": [{"condition": "A", "tasks": ["C01_two_sum", "M3_geom"]}, {"condition": "K", "tasks": ["C10_gcd", "M5_handshakes"]}], "names": {"A": "Assistant 1", "K": "Assistant 2"}}, "lang": "zh", "via": "signin", "pilot": false}
 {"t": 1796737987.219, "event": "consent", "agree": true}
+{"t": 1796738018.093, "event": "background", "profile": "软件工程专业，使用Python做开发3年", "years": "more than 3 years", "ratings": {"basics": 1, "dict": 1, "nested_loops": 1, "hashing": 1, "recursion": 1, "math_basics": 1, "math_counting": 1, "math_series": 1, "math_advanced": 1}}
