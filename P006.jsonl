@@ -1,0 +1,1 @@
+{"t": 1796738251.319, "event": "session_start", "assignment": {"pnum": 6, "blocks": [{"condition": "K", "tasks": ["C10_gcd", "M5_handshakes"]}, {"condition": "A", "tasks": ["C01_two_sum", "M3_geom"]}], "names": {"K": "Assistant 1", "A": "Assistant 2"}}, "lang": "en", "via": "signin", "pilot": false}
