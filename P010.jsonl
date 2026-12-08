@@ -11,3 +11,4 @@
 {"t": 1796740476.596, "event": "check", "task": "M5_handshakes", "concept": "generating_functions", "pick": "B", "correct": "A", "passed": false}
 {"t": 1796740504.072, "event": "assist_done", "task": "M5_handshakes", "shown_path": "over_derived", "self_rating": 2, "seconds": 61.8}
 {"t": 1796740693.764, "event": "tests", "task": "M5_handshakes", "answers": ["66", "56"], "correct": [true, true], "modified_code": null, "tests": {"passed": "", "total": ""}, "focus": {"away_n": 0, "away_s": 0.0}, "focus_total": {"away_n": 0, "away_s": 0.0}, "seconds": 189.7, "escalate_choice": null}
+{"t": 1796740695.9, "event": "task_start", "block": 1, "condition": "A", "task": "C01_two_sum", "domain": "code", "assistant": "Assistant 2", "k": 2, "plan": {"condition": "A", "domain": "code", "action": "EXPLAIN", "path": "hashmap", "explain": ["hashing"], "scaffold": [], "flag": [], "alt_path": null, "f": {"hashmap": {"hashing": 0.0028, "dict": 0.1513, "iteration": 0.7228}}}}
