@@ -1,2 +1,3 @@
 pnum,lang,block,condition,assistant,domain,task,action,path,best_path,n_scaffold,check_pass,self_rating,q1_correct,q2_correct,q_score,mod_passed,mod_total,mod_pass,t_assistant_s,t_tests_s,away_n,away_s,via_link
 5,zh,0,A,Assistant 1,code,C01_two_sum,EXPLAIN,hashmap,hashmap,0,,5,1,1,1.0,0,2,0,59.1,292.5,11,111.4,1
+5,zh,0,A,Assistant 1,math,M3_geom,EXPLAIN,over_derived,over_derived,0,,3,1,1,1.0,,,,194.4,256.4,3,150.7,1
